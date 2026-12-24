@@ -45,10 +45,9 @@ git clone [https://github.com/nabillarisma10-cmd/pbo_kelompok3.git]
 cd pbo_kelompok3
 ```
 
-4. Salin file `env.example.json` menjadi `env.json`.
-5. Buka file `env.json`, kemudian isi dengan konfigurasi dari dashboard Supabase.
+4. Buka file `env.example.json`, kemudian isi dengan konfigurasi dari dashboard Supabase.
 
-Contoh isi `env.json`:
+Contoh isi `env.example.json`:
 
 ```json
 {
@@ -57,7 +56,7 @@ Contoh isi `env.json`:
 }
 ```
 
-6. Simpan file `env.json`.
+6. Simpan file `env.example.json`.
 7. Jalankan perintah berikut:
 
 ```bash
