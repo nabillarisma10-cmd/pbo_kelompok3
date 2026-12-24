@@ -1,6 +1,6 @@
-<<<<<<< HEAD
+HEAD
 # pbo_kelompok3
-=======
+
 # KELOMPOK 3
 Nama Khanza Atthama Hamzah peran: Mahasiswa A
 Nama Muhammad Andika Damarjati Peran: Mahasiswa B
@@ -24,4 +24,4 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
->>>>>>> 34d3a65 (commit main)
+ 34d3a65 (commit main)
