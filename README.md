@@ -15,7 +15,7 @@ Proyek ini merupakan aplikasi Galeri Foto yang dibuat untuk memenuhi tugas mata 
 1. Buka website [Supabase](https://supabase.com), kemudian login.
 2. Pilih **Create a new project**.
 3. Lengkapi form pembuatan proyek:
-   - Project Name: `pbo-kelompok3-geleri`
+   - Project Name: `pbo-kelompok3-galeri`
    - Database Password: buat password database.
    - Region: biarkan Auto.
 4. Gulir ke bawah, kemudian klik **Create new project**.
