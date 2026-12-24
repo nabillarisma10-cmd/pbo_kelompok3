@@ -1,9 +1,15 @@
 <<<<<<< HEAD
 # pbo_kelompok3
 =======
-# kelompok_3
+# KELOMPOK 3
+Nama Khanza Atthama Hamzah peran: Mahasiswa A
+Nama Muhammad Andika Damarjati Peran: Mahasiswa B
+Nama Nabilla Risma Ramadhani Peran: Mahasiswa C
 
-A new Flutter project.
+Cara Setup Supabase
+- Create a new project ->Lengkapi form pembuatan proyek: Project name : kelompok3-galeri, buat Database password, Region: biarkan Auto,  Gulir ke bawah lalu klik Create new project.
+- Jalankan skrip SQL untuk tabel, RLS, Realtime, dan bucket  -> Di menu sebelah kiri dashboard Supabase, klik SQL Editor -> New query, Salin dan tempel skrip SQL, Pastikan skrip tersebut membuat: Tabel photos, Kebijakan RLS (Row Level Security), Mengaktifkan Realtime, Membuat storage bucket bernama photos
+
 
 ## Getting Started
 
