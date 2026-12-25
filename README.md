@@ -1,21 +1,77 @@
-<<<<<<< HEAD
-# pbo_kelompok3
-=======
-# kelompok_3
+# GALERI FOTO - KELOMPOK 3
 
-A new Flutter project.
+Proyek ini merupakan aplikasi Galeri Foto yang dibuat untuk memenuhi tugas mata kuliah Pemrograman Berorientasi Objek (DTI3019), Program Studi D-4 Teknik Informatika.
 
-## Getting Started
+## 1. Anggota Kelompok
 
-This project is a starting point for a Flutter application.
+| No. | Nama | Peran |
+|---|---|---|
+| 1 | Khanza Atthama Hamzah | Mahasiswa A - Repo & Integrasi |
+| 2 | Muhammad Andika Damarjati | Mahasiswa B - Data & Halaman Galeri |
+| 3 | Nabilla Risma Ramadhani | Mahasiswa C - Form & Dokumentasi |
 
-A few resources to get you started if this is your first Flutter project:
+## 2. Cara Setup Supabase
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+1. Buka website [Supabase](https://supabase.com), kemudian login.
+2. Pilih **Create a new project**.
+3. Lengkapi form pembuatan proyek:
+   - Project Name: `pbo-kelompok3-galeri`
+   - Database Password: buat password database.
+   - Region: biarkan Auto.
+4. Gulir ke bawah, kemudian klik **Create new project**.
+5. Setelah proyek berhasil dibuat, buka menu **SQL Editor**.
+6. Klik **New query**.
+7. Salin dan tempel skrip SQL dari file `supabase/setup.sql`.
+8. Jalankan skrip SQL tersebut.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
->>>>>>> 34d3a65 (commit main)
+Skrip SQL digunakan untuk:
+- Membuat tabel `photos`.
+- Mengatur kebijakan RLS (Row Level Security).
+- Mengaktifkan Realtime.
+- Membuat Storage Bucket bernama `photos`.
+
+## 3. Cara Menjalankan Aplikasi dengan env.json
+
+1. Pastikan Flutter dan Dart sudah terpasang.
+2. Clone repository GitHub kelompok:
+
+```bash
+git clone [https://github.com/nabillarisma10-cmd/pbo_kelompok3.git]
+```
+
+3. Masuk ke folder proyek:
+
+```bash
+cd pbo_kelompok3
+```
+
+4. Buka file `env.example.json`, kemudian isi dengan konfigurasi dari dashboard Supabase.
+
+Contoh isi `env.example.json`:
+
+```json
+{
+  "SUPABASE_URL": "https://mdlypxxnuqecxcuvugrc.supabase.co",
+  "SUPABASE_PUBLISHABLE_KEY": "sb_publishable_9wLLkX_9jBYrASlV-A2r0Q_RYMus2bW"
+}
+```
+
+6. Simpan file `env.example.json`.
+7. Jalankan perintah berikut:
+
+```bash
+flutter pub get
+flutter run
+```
+
+**Catatan:**
+- File `env.json` tidak boleh diunggah ke GitHub karena berisi konfigurasi proyek.
+- File `env.example.json` digunakan sebagai contoh konfigurasi.
+- Gunakan Anon Key, bukan Service Role Key.
+
+## 4. Teknologi yang Digunakan
+
+- Flutter
+- Dart
+- Supabase
+- Git dan GitHub
